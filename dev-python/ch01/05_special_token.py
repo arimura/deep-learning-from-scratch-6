@@ -54,7 +54,7 @@ class BPETokenizer:
     def __init__(self, merge_ruls, end_token="<|endoftext|>"):
         self.merge_rules = merge_rules
         self.end_token = end_token
-        self.end_token_id = 255 + len(merge_rules)
+        self.end_token_id = 256 + len(merge_rules)
 
         self.id_to_bytes = {i: bytes([i]) for i in range(256)}
         for (id1, id2), new_id in merge_rules.items():
