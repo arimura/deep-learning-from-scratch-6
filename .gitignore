@@ -1,2 +1,5 @@
 .venv/
 tmp.local/
+
+__pycache__/
+*.py[cod]

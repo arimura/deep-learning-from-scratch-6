@@ -6,7 +6,7 @@ import pickle
 from codebot.tokenizer import train_bpe
 
 vocab_size = 1000
-text = open("codebot/tiny_codex.txt").read()
+text = open("codebot/tiny_codes.txt").read()
 merge_rules = train_bpe(text, vocab_size)
 
 with open("codebot/merge_rules.pkl","wb") as f:
